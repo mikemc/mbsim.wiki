@@ -1,0 +1,5 @@
+* [CAMISIM](https://github.com/CAMI-challenge/CAMISIM)
+* [community-simulator Python package](https://github.com/Emergent-Behaviors-in-Biology/community-simulator)
+* [MB-GAN](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giab005/6128917)
+* [SparseDOSSA 2 R package](https://huttenhower.sph.harvard.edu/sparsedossa2/)
+* [microbiomeDASim](http://bioconductor.org/packages/release/bioc/html/microbiomeDASim.html)
