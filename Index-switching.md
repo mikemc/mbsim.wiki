@@ -24,7 +24,11 @@ TODO:
 
 [larsson2018comp] Larsson AJM, Stanley G, Sinha R, Weissman IL, Sandberg R. 2018. Computational correction of index switching in multiplexed sequencing libraries. Nat Methods 15:305–307. doi:10.1038/nmeth.4666
 
+[li2018reli] Li Q, Zhao X, Zhang W, Wang L, Wang Jingjing, Xu D, Mei Z, Liu Q, Du S, Li Z, Liang X, Wang X, Wei H, Liu P, Zou J, Shen H, Chen A, Drmanac S, Liu JS, Li L, Jiang H, Zhang Y, Wang Jian, Yang H, Xu X, Drmanac R, Jiang Y. 2019. Reliable multiplex sequencing with rare index mis-assignment on DNB-based NGS platform. BMC Genomics 20:215. doi:10.1186/s12864-019-5569-5
+
 [owens2018anov] Owens GL, Todesco M, Drummond EBM, Yeaman S, Rieseberg LH. 2018. A novel post hoc method for detecting index switching finds no evidence for increased switching on the Illumina HiSeq X. Mol Ecol Resour 18:169–175. doi:10.1111/1755-0998.12713
+
+[schnell2015tagj] Schnell IB, Bohmann K, Gilbert MTP. 2015. Tag jumps illuminated - reducing sequence-to-sample misidentifications in metabarcoding studies. Mol Ecol Resour 15:1289–1303. doi:10.1111/1755-0998.12402
 
 [sinha2017inde] Sinha R, Stanley G, Gulati GS, Ezran C, Travaglini KJ, Wei E, Chan CKF, Nabhan AN, Su T, Morganti RM, Conley SD, Chaib H, Red-Horse K, Longaker MT, Snyder MP, Krasnow MA, Weissman IL. 2017. Index Switching Causes “Spreading-Of-Signal” Among Multiplexed Samples In Illumina HiSeq 4000 DNA Sequencing. bioRxiv 125724. doi:10.1101/125724
 
