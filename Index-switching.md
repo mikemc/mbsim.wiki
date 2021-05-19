@@ -9,8 +9,8 @@ TODO:
 * Synthesize the below references to determine models consistent with the views of these references.
   * Likely these models (for dual-indexing experiments) will be framed in terms of each sample having forward and reverse index sequences and getting misassigned when one or both is swapped and the resulting combination corresponds to another sample (and discarded when the new combination is not valid)
   * Does it make sense to think of switching as occurring between the corresponding indices of two DNA fragments? Or does it involve free index sequences, in which case it depends on the concentrations of free index sequences?
-* Consider the role of library concentration in determining the dynamics
-  * Need to refind the reference that suggested that the input concentration of a sample was relevant since low concentration samples lead to a greater availability of unused index sequences
+* Consider the role of sample biomass or DNA concentration in determining the dynamics
+  * See @hornung2019issu (Section "Index hopping") which suggests that the DNA concentration of a sample is relevant; low-concentration samples can lead to an excess of unligated adapters, which can ligate with DNA fragments from other samples that are not already ligated with an adapter
 
 # References
 
@@ -19,6 +19,8 @@ TODO:
 [eisenhofer2019cont] Eisenhofer R, Minich JJ, Marotz C, Cooper A, Knight R, Weyrich LS. 2019. Contamination in Low Microbial Biomass Microbiome Studies: Issues and Recommendations. Trends Microbiol 27:105–117. doi:10.1016/j.tim.2018.11.003
 
 [farouni2020mode] Farouni R, Djambazian H, Ferri LE, Ragoussis J, Najafabadi HS. 2020. Model-based analysis of sample index hopping reveals its widespread artifacts in multiplexed single-cell RNA-sequencing. Nat Commun 11:1–8. doi:10.1038/s41467-020-16522-z
+
+[hornung2019issu] Hornung BVH, Zwittink RD, Kuijper EJ. 2019. Issues and current standards of controls in microbiome research. FEMS Microbiol Ecol 95:1–7. doi:10.1093/femsec/fiz045
 
 [illumina2017effe] Illumina. 2017. Effects of Index Misassignment on Multiplexing and Downstream Analysis. https://www.illumina.com/content/dam/illumina-marketing/documents/products/whitepapers/index-hopping-white-paper-770-2017-004.pdf
 
